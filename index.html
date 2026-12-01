@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mercwar Avis-Station — Live Visitor Hub to meet, share, trade, and send Avis Signals." />
+  <title>Mercwar Avis-Station — Visitor Hub &amp; Trading Post</title>
+  <link rel="stylesheet" href="./base.css?v=1.0.8" />
+  <link rel="stylesheet" href="./layout.css?v=1.0.8" />
+  <link rel="stylesheet" href="./avis-window.css?v=1.0.8" />
+  <link rel="stylesheet" href="./dhtml-fx.css?v=1.0.8" />
+</head>
+<body>
+
+<header>
+  <div class="brand-area" style="display:flex; flex-direction:column; gap:3px;">
+    <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+      <h1>Mercwar Avis-Station</h1>
+      <span class="badge">Visitor Hub</span>
+    </div>
+    <div class="muted-text" style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:0.75rem;">
+      <span>Mercwar Network Relay • Meet, Share &amp; Trade</span>
+      <span>|</span>
+      <a href="https://cron.iblogger.org/AI-DL" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">AI-DL</a>
+      <span>•</span>
+      <a href="https://cron.iblogger.org/Station" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Cyborg Station</a>
+    </div>
+  </div>
+
+  <div class="profile-bar">
+    <span id="statusIndicator" class="muted-text">Mode: Local Multi-Tab</span>
+    <input type="text" id="usernameInput" placeholder="Enter your handle..." maxlength="24" />
+    <button id="saveNameBtn">Set Name</button>
+  </div>
+</header>
+
+<div class="grid">
+  <!-- COLUMN 1: ONLINE VISITORS (CLICK TO SEND AVIS SIGNAL) -->
+  <section class="card">
+    <div class="card-header">
+      <span>Online Visitors</span>
+      <span id="visitorCount" class="badge">0</span>
+    </div>
+    <div class="card-sub">Click a visitor to open an Avis Signal</div>
+    <div class="card-body" id="visitorList"></div>
+  </section>
+
+  <!-- COLUMN 2: LOUNGE & SHARED ITEMS -->
+  <section class="card">
+    <div class="card-header">
+      <span>Lounge &amp; Shared Items</span>
+      <button class="secondary sm-btn" id="clearFeedBtn">Clear View</button>
+    </div>
+    <div class="card-body" id="feedList"></div>
+    <form class="card-footer" id="shareForm">
+      <input type="text" id="chatInput" placeholder="Say hello or share a note/URL..." class="flex-1" required />
+      <button type="submit">Post</button>
+    </form>
+  </section>
+
+  <!-- COLUMN 3: TRADING POST WITH FILTER & RESPONSE CHAINS -->
+  <section class="card">
+    <div class="card-header">
+      <span>Trading Post</span>
+      <span id="tradeCount" class="badge">0</span>
+    </div>
+    <div class="filter-bar">
+      <input type="text" id="tradeSearchInput" placeholder="Filter by item or user..." />
+      <select id="tradeStatusFilter">
+        <option value="all">All Trades</option>
+        <option value="open">Open Only</option>
+        <option value="claimed">Accepted</option>
+        <option value="mine">My Listings</option>
+      </select>
+    </div>
+    <div class="card-body" id="tradeList"></div>
+    <form class="card-footer trade-form" id="tradeForm">
+      <input type="text" id="offerInput" placeholder="Offering (e.g., 3D Asset, Code Snippet)" required />
+      <input type="text" id="wantInput" placeholder="Seeking in return..." required />
+      <button type="submit">List Trade</button>
+    </form>
+  </section>
+</div>
+
+<!-- Container for Draggable Avis Signal Windows -->
+<div id="avisLayer"></div>
+
+<script src="./network.js?v=1.0.8"></script>
+<script src="./avis-signal.js?v=1.0.8"></script>
+<script src="./app.js?v=1.0.8"></script>
+<script src="./dhtml-fx.js?v=1.0.8"></script>
+</body>
+</html>
