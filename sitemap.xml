@@ -22,6 +22,9 @@
     <loc>https://github.com/mercwar/Avis-Station/blob/main/LICENSE</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Avis-Station/blob/main/_config.yml</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Avis-Station/blob/main/avis-window.css</loc>
   </url>
   <url>
@@ -32,6 +35,9 @@
   </url>
   <url>
     <loc>https://github.com/mercwar/Avis-Station/blob/main/sitemap.xml</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Avis-Station/blob/main/.gitmodules</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Avis-Station/blob/main/avs-st.jpg</loc>
