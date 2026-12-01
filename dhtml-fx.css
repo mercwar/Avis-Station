@@ -7,8 +7,8 @@
   overflow: hidden;
   background: radial-gradient(
     circle at 50% 45%,
-    rgba(56, 189, 248, 0.04) 0%,
-    rgba(15, 23, 42, 0.18) 100%
+    rgba(234, 179, 8, 0.03) 0%,
+    rgba(5, 5, 7, 0.22) 100%
   );
 }
 
@@ -17,11 +17,11 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.7)) drop-shadow(0 0 10px rgba(245, 158, 11, 0.4));
+  filter: drop-shadow(0 0 6px rgba(234, 179, 8, 0.65)) drop-shadow(0 0 10px rgba(220, 38, 38, 0.35));
 }
 
 .dhtml-beam-line {
-  stroke: #38bdf8;
+  stroke: #eab308;
   stroke-width: 2;
   stroke-dasharray: 8 6;
   fill: none;
@@ -36,21 +36,22 @@
 }
 
 @keyframes dhtmlBeamHue {
-  0% { stroke: #38bdf8; }
-  100% { stroke: #f59e0b; }
+  0% { stroke: #eab308; }
+  50% { stroke: #38bdf8; }
+  100% { stroke: #dc2626; }
 }
 
-/* Smooth Gradient Telemetry Toast */
+/* Smooth Black Glass & Gold Telemetry Toast */
 .dhtml-toast {
   position: fixed;
   bottom: 18px;
   left: 50%;
   transform: translateX(-50%) translateY(16px);
-  background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 41, 59, 0.85));
-  border: 1px solid rgba(56, 189, 248, 0.5);
-  border-left: 3px solid #f59e0b;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
-  color: #f8fafc;
+  background: linear-gradient(135deg, rgba(8, 8, 10, 0.92), rgba(20, 18, 12, 0.9));
+  border: 1px solid rgba(234, 179, 8, 0.55);
+  border-left: 3px solid #dc2626;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
+  color: #fef08a;
   padding: 7px 16px;
   border-radius: 6px;
   font-size: 0.78rem;
@@ -66,7 +67,7 @@
   transform: translateX(-50%) translateY(0);
 }
 
-/* Glowing DHTML HUD Corner Brackets */
+/* Glowing Gold HUD Corner Brackets */
 .card, .avis-window {
   position: relative;
 }
@@ -75,7 +76,7 @@
   position: absolute;
   width: 12px;
   height: 12px;
-  border-color: #38bdf8;
+  border-color: #eab308;
   border-style: solid;
   pointer-events: none;
   opacity: 0.85;
@@ -84,7 +85,8 @@
 
 .card:hover .dhtml-corner,
 .avis-window:hover .dhtml-corner {
-  border-color: #f59e0b;
+  border-color: #fef08a;
+  filter: drop-shadow(0 0 6px rgba(234, 179, 8, 0.75));
   width: 15px;
   height: 15px;
 }
@@ -94,14 +96,14 @@
 .dhtml-corner.bl { bottom: 0; left: 0; border-width: 0 0 2px 2px; border-bottom-left-radius: 8px; }
 .dhtml-corner.br { bottom: 0; right: 0; border-width: 0 2px 2px 0; border-bottom-right-radius: 8px; }
 
-/* Smooth Gradient Header Telemetry Readout */
+/* Smooth Black Glass Header Telemetry Readout */
 #dhtmlTelemetry {
   font-family: monospace;
   font-size: 0.75rem;
-  color: #38bdf8;
-  background: linear-gradient(135deg, rgba(15, 23, 42, 0.55), rgba(30, 41, 59, 0.45));
-  border: 1px solid rgba(56, 189, 248, 0.4);
-  border-left: 3px solid #f59e0b;
+  color: #fde047;
+  background: linear-gradient(135deg, rgba(8, 8, 10, 0.78), rgba(20, 18, 12, 0.72));
+  border: 1px solid rgba(234, 179, 8, 0.45);
+  border-left: 3px solid #38bdf8;
   padding: 4px 10px;
   border-radius: 5px;
 }
