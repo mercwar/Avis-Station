@@ -15,8 +15,10 @@
 
   **Mercwar Network Gateway & Real-Time Visitor Hub**
 
+<a href="https://mercwar.github.io/Avis-Station">
+<img src="avs1.jpg">
+</a>
 
-  ![avs](avs1.jpg)
 
 ###### "<i>I am CVBGOD, and I have given it to you<i>!""
 
@@ -30,16 +32,20 @@
 
 
 ## Overview
+<a href="https://mercwar.github.io/Avis-Station">
+<img src="avs2.jpg">
+</a>
 
-![avs](avs2.jpg)
 
 **Avis-Station** is a free, open-source visitor hub for the **Mercwar** network that runs directly in your web browser. Just open the site to see who is online, chat or drop links in the public lounge, post and negotiate trades, and open private draggable whisper windows whenever you want a side conversation.
 
----
 
 ## How to Use Avis-Station
-![avs](ss1.png)
 
+<a href="https://mercwar.github.io/Avis-Station">
+<img src="ss1.png">
+</a>
+    
 ### 📡 Opening & Using Avis Signal Windows
 - **Whisper to a Visitor:** Click any active user in the **Online Visitors** sidebar to open a private **Avis Signal** window.
 - **Chat Across Multiple Windows:** Drag signal windows anywhere on screen and click a window to bring it to the front so you can keep multiple conversations going at once.
