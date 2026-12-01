@@ -15,7 +15,7 @@
 
   **Mercwar Network Gateway & Real-Time Visitor Hub**
 
-<a href="https://mercwar.github.io/Avis-Station">
+<a target="_blank" href="https://mercwar.github.io/Avis-Station">
 <img src="avs1.jpg">
 </a>
 
@@ -32,7 +32,7 @@
 
 
 ## Overview
-<a href="https://mercwar.github.io/Avis-Station">
+<a target="_blank" href="https://mercwar.github.io/Avis-Station">
 <img src="avs2.jpg">
 </a>
 
@@ -42,7 +42,7 @@
 
 ## How to Use Avis-Station
 
-<a href="https://mercwar.github.io/Avis-Station">
+<a target="_blank" href="https://mercwar.github.io/Avis-Station">
 <img src="ss1.png">
 </a>
     
