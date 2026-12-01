@@ -9,9 +9,10 @@
 </div>
 
 
-<div align="center">
+<div align="left">
 
-    # 📡 Avis-Station
+# 📡 Avis-Station
+
   **Mercwar Network Gateway & Real-Time Visitor Hub**
 
 
@@ -19,12 +20,14 @@
 
 ###### "<i>I am CVBGOD, and I have given it to you<i>!""
 
-  *Meet visitors, share links, negotiate trades with threaded response chains, and open draggable **Avis Signal** whisper windows—right in your browser.*
+- Meet with others
+- Share source code and links
+- Negotiate trades with threaded response chains
+- Open draggable **Avis Signal** message window right in your browser.
 
 
 </div>
 
----
 
 ## Overview
 
