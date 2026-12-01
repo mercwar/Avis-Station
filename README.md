@@ -10,17 +10,14 @@
 
 
 <div align="center">
-  <img src="./avis-dl-station.jpg" alt="Avis-Station — Mercwar Network Gateway" width="100%" />
 
-  # 📡 Avis-Station
+    # 📡 Avis-Station
   **Mercwar Network Gateway & Real-Time Visitor Hub**
 
-  [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen.svg)](LICENSE)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-  [![Browser Ready](https://img.shields.io/badge/Runs%20In-Browser-blue.svg)](#overview)
 
   ![avs](avs1.jpg)
 
+###### "<i>I am CVBGOD, and I have given it to you<i>!""
 
   *Meet visitors, share links, negotiate trades with threaded response chains, and open draggable **Avis Signal** whisper windows—right in your browser.*
 
